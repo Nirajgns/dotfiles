@@ -8,7 +8,11 @@ return {
     preview = {
       filetypes = { 'markdown', 'html' },
       ignore_buftypes = { 'nofile' },
-      hybrid_modes = { 'v' },
+      modes = { 'n', 'no', 'c', 'i' },
+      -- Reveal raw markdown around the cursor in insert mode
+      hybrid_modes = { 'i' },
+      -- Restrict the raw markdown reveal to the cursor line instead of the whole block
+      linewise_hybrid_mode = true,
     },
     markdown = {
       headings = {

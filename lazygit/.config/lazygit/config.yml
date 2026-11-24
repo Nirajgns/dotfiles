@@ -4,3 +4,34 @@ git:
     pager: delta --dark --paging=never 
     # pager: ydiff -p cat -s --wrap --width={{columnWidth}}   
     useConfig: false
+
+
+gui:
+  theme:
+    activeBorderColor:
+      - '#89b4fa' # Blue (Accent)
+      - bold
+    inactiveBorderColor:
+      - '#a6adc8' # Subtext0
+    searchingActiveBorderColor:
+      - '#f9e2af' # Yellow
+    optionsTextColor:
+      - '#89b4fa' # Blue (Accent)
+    selectedLineBgColor:
+      - '#313244' # Surface0
+    inactiveViewSelectedLineBgColor:
+      - '#1e1e2e' # Base
+    cherryPickedCommitBgColor:
+      - '#45475a' # Surface1
+    cherryPickedCommitFgColor:
+      - '#89b4fa' # Blue (Accent)
+    markedBaseCommitBgColor:
+      - '#f9e2af' # Yellow
+    markedBaseCommitFgColor:
+      - '#1e1e2e' # Base
+    unstagedChangesColor:
+      - '#f38ba8' # Red
+    defaultFgColor:
+      - '#cdd6f4' # Text
+  authorColors:
+    '*': '#b4befe' # Lavender

@@ -74,13 +74,16 @@ fi
 
 # ----- Lazy-load nvm -----
 export NVM_DIR="$HOME/.nvm"
+export NVM_DIR="$HOME/.nvm"
+
 nvm() {
-  [ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"
-  [ -s "$NVM_DIR/bash_completion" ] && \. "$NVM_DIR/bash_completion"
+  unset -f nvm
+  [ -s "$NVM_DIR/nvm.sh" ] && source "$NVM_DIR/nvm.sh"
+  [ -s "$NVM_DIR/bash_completion" ] && source "$NVM_DIR/bash_completion"
   nvm "$@"
 }
 
-. "$HOME/.local/bin/env"
+[[ -f "$HOME/.local/bin/env" ]] && source "$HOME/.local/bin/env"
 
 # ----- Auto-cd with yazi-----
 function y() {

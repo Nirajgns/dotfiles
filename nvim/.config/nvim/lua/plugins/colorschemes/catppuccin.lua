@@ -1,40 +1,82 @@
 return {
   'catppuccin/nvim',
-  -- enabled = false,
   name = 'catppuccin',
+  enabled = false,
   config = function()
     require('catppuccin').setup({
+      -- Main theme variant
+      flavour = 'mocha',
+
+      -- Terminal colors follow the Catppuccin palette
+      term_colors = true,
+
+      -- Floating window appearance
       float = {
         transparent = true,
         solid = true,
       },
-      integrations = {
-        telescope = {
-          enabled = true,
-          style = 'nvchad',
-        },
-        snacks = true,
-        blink_cmp = true,
-      },
+
+      -- Slightly darker Mocha background.
+      -- base: main editor background
+      -- mantle: secondary UI background
+      -- crust: darkest UI background
       color_overrides = {
-        mocha = { base = '#111118', mantle = '#12121c', crust = '#19191f' },
+        mocha = {
+          base = '#0f0f15',
+          mantle = '#101019',
+          crust = '#18181f',
+        },
       },
-      flavour = 'mocha',
-      term_colors = true,
-      no_bold = false,
+
+      -- Remove visible vertical borders between windows.
+      -- Both highlight groups are included for compatibility
+      -- with different Neovim versions and plugins.
+      custom_highlights = function(colors)
+        return {
+          WinSeparator = {
+            fg = colors.base,
+            bg = colors.base,
+          },
+
+          VertSplit = {
+            fg = colors.base,
+            bg = colors.base,
+          },
+
+          -- Neo-tree window separator
+          NeoTreeWinSeparator = {
+            fg = colors.base,
+            bg = colors.base,
+          },
+        }
+      end,
+
+      -- Syntax highlighting styles
       styles = {
         comments = { 'italic' },
         conditionals = { 'italic' },
         loops = { 'italic' },
         functions = { 'italic' },
-        --   keywords = {},
         strings = { 'italic' },
-        --   variables = {},
-        --   numbers = {},
-        --   booleans = {},
-        --   properties = {},
         types = { 'italic' },
-        --   operators = {},
+      },
+
+      -- Plugin integrations
+      integrations = {
+        -- Telescope
+        telescope = {
+          enabled = true,
+          style = 'nvchad',
+        },
+
+        -- Snacks.nvim
+        snacks = true,
+
+        -- Blink completion
+        blink_cmp = true,
+
+        -- Neo-tree
+        neotree = true,
       },
     })
   end,

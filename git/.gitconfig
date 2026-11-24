@@ -16,8 +16,14 @@
 
 [delta]
     navigate = true  # use n and N to move between diff sections
-    dark = true      # or light = true, or omit for auto-detection
-    line-numbers = true
+[delta]
+    syntax-theme = Catppuccin Mocha
+    minus-style = syntax "#3B1219"
+    minus-emph-style = syntax "#63222F"
+    plus-style = syntax "#1C3A2D"
+    plus-emph-style = syntax "#2C5945"
+    line-numbers-minus-style = "#cc8ba8"
+    line-numbers-plus-style = "#a6cca1"
 [merge]
     conflictstyle = zdiff3
 [pull]

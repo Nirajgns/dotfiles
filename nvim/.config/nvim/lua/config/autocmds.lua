@@ -65,7 +65,7 @@ vim.api.nvim_create_autocmd('BufEnter', {
 })
 
 --=============FONT SIZE SETTINGS IN NEOVIDE==============--
-vim.g.gui_font_default_size = 13.6
+vim.g.gui_font_default_size = 14.3
 
 RefreshGuiFont = function()
   if vim.g.neovide then

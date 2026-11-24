@@ -55,9 +55,18 @@ opt.list = false --to remove "-" while typing "space"
 -- opt.foldlevel = 20
 -- vim.o.foldmethod = 'syntax'
 -- vim.o.foldexpr = 'nvim_treesitter#foldexpr()'
--- vim.wo.foldtext =
+-- vim.wo.foldmext =
 --   [[substitute(getline(v:foldstart), '\\t', repeat(' ', &tabstop), 'g') .'     ...' . substitute(getline(v:foldend), '\\t', repeat(' ', &tabstop), 'g') . '         ====>>>    ' . (v:foldend - v:foldstart + 1) . ' lines folded!']]
 -- vim.wo.fillchars = 'fold:\\'
 --
 -- vim.wo.foldnestmax = 3
 -- vim.wo.foldminlines = 1
+--
+-- vim.opt.cmdheight = 0
+-- vim.opt.lazyredraw = false
+--
+-- vim.ui_attach = nil
+--
+--
+
+vim.g.lazyvim_ts_lsp = 'tsc'

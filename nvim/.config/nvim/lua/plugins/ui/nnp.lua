@@ -5,7 +5,7 @@ return {
   config = function()
     require('no-neck-pain').setup({
       debug = false,
-      width = 120,
+      width = 95,
       minSideBufferWidth = 20,
       disableOnLastBuffer = false,
       killAllBuffersOnDisable = false,

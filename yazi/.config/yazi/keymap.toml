@@ -48,7 +48,12 @@ desc = "Rename bookmark by fzf"
 [[mgr.prepend_keymap]]
 on = "/"
 run = "plugin smart-filter"
-desc = "Smart filter"
+desc = "Smart filter (type to narrow files)"
+
+[[mgr.prepend_keymap]]
+on = "F"
+run = "filter"
+desc = "Filter files without smart navigation"
 
 [[mgr.prepend_keymap]]
 on = "<A-y>"
@@ -58,6 +63,7 @@ desc = "Copy contents of file"
 [[mgr.prepend_keymap]]
 on = "<C-y>"
 run = ["plugin system-clipboard"]
+desc = "Copy selected paths with system-clipboard"
 
 [[mgr.prepend_keymap]]
 on = ["c", "m"]
@@ -74,3 +80,90 @@ desc = "Show or hide the preview pane"
 on = "<A-h>"
 run = "hidden toggle"
 desc = "Toggle the visibility of hidden files"
+
+# Navigation and location helpers
+[[mgr.prepend_keymap]]
+on = ["g", "h"]
+run = "cd ~"
+desc = "Go to home directory"
+
+[[mgr.prepend_keymap]]
+on = ["g", "c"]
+run = "cd ~/.config"
+desc = "Go to config directory"
+
+[[mgr.prepend_keymap]]
+on = ["g", "t"]
+run = "cd /tmp"
+desc = "Go to temporary directory"
+
+[[mgr.prepend_keymap]]
+on = ["g", "r"]
+run = "back"
+desc = "Go to previous directory"
+
+[[mgr.prepend_keymap]]
+on = ["g", "n"]
+run = "forward"
+desc = "Go to next directory"
+
+# File operations
+[[mgr.prepend_keymap]]
+on = ["c", "c"]
+run = "yank"
+desc = "Yank (copy) selected files"
+
+[[mgr.prepend_keymap]]
+on = ["c", "x"]
+run = "yank --cut"
+desc = "Cut selected files"
+
+[[mgr.prepend_keymap]]
+on = "p"
+run = "plugin smart-paste"
+desc = "Paste into hovered directory or current directory"
+
+[[mgr.prepend_keymap]]
+on = ["P"]
+run = "paste --force"
+desc = "Paste and overwrite"
+
+[[mgr.prepend_keymap]]
+on = ["d", "d"]
+run = "remove"
+desc = "Delete selected files"
+
+[[mgr.prepend_keymap]]
+on = ["a"]
+run = "create"
+desc = "Create a file or directory"
+
+[[mgr.prepend_keymap]]
+on = ["r"]
+run = "rename"
+desc = "Rename selected file"
+
+[[mgr.prepend_keymap]]
+on = ["."]
+run = "search --via=fd"
+desc = "Search recursively with fd"
+
+[[mgr.prepend_keymap]]
+on = ["<C-s>"]
+run = "escape --search"
+desc = "Clear search/filter and selection"
+
+[[mgr.prepend_keymap]]
+on = ["<A-P>"]
+run = "plugin toggle-pane max-preview"
+desc = "Maximize or restore preview pane"
+
+[[mgr.prepend_keymap]]
+on = "f"
+run = "plugin jump-to-char"
+desc = "Jump to the next file by first character"
+
+[[mgr.prepend_keymap]]
+on = "<C-o>"
+run = "plugin visual-pivot"
+desc = "Move to the other end of the selection"

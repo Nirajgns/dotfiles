@@ -1,8 +1,9 @@
 {
 	"file_history":
 	[
-		"/home/niraj/.config/nvim/lua/config/lazy.lua",
 		"/home/niraj/.config/nvim/lua/config/keymaps.lua",
+		"/home/niraj/.config/nvim/lua/config/options.lua",
+		"/home/niraj/.config/nvim/lua/config/lazy.lua",
 		"/home/niraj/.config/nvim/lua/config/autocmds.lua",
 		"/home/niraj/.config/nvim/lua/plugins/utils/snacks.lua",
 		"/home/niraj/Desktop/install-yaak.sh",
@@ -127,8 +128,7 @@
 		"/home/niraj/.config/mimeapps.list",
 		"/home/niraj/.config/dleyna-server-service.conf",
 		"/home/niraj/.config/baloofileinformationrc",
-		"/home/niraj/.config/dolphinrc",
-		"/home/niraj/.config/user-dirs.locale"
+		"/home/niraj/.config/dolphinrc"
 	],
 	"folder_history":
 	[
@@ -147,19 +147,19 @@
 		"/home/niraj/Desktop/Projects/todo_app",
 		"/home/niraj/Desktop/Projects/Nomad-backend-master"
 	],
-	"last_version": 4200,
+	"last_version": 4215,
 	"last_window_id": 45,
 	"log_indexing": false,
-	"next_update_check": 1757152749,
+	"next_update_check": 1794774836,
 	"settings":
 	{
-		"new_window_full_screen": true,
-		"new_window_height": 1040.0,
-		"new_window_maximized": false,
+		"new_window_full_screen": false,
+		"new_window_height": 469.0,
+		"new_window_maximized": true,
 		"new_window_position":
 		[
 			0.0,
-			0.0
+			46.0
 		],
 		"new_window_settings":
 		{
@@ -285,8 +285,8 @@
 			},
 			"file_history":
 			[
-				"/home/niraj/.config/nvim/lua/config/options.lua",
 				"/home/niraj/.config/nvim/lua/config/keymaps.lua",
+				"/home/niraj/.config/nvim/lua/config/options.lua",
 				"/home/niraj/.config/nvim/lua/config/autocmds.lua",
 				"/home/niraj/.config/nvim/lua/plugins/utils/snacks.lua",
 				"/home/niraj/Desktop/install-yaak.sh",
@@ -524,7 +524,7 @@
 			{
 			}
 		},
-		"new_window_width": 960.0
+		"new_window_width": 824.0
 	},
 	"windows":
 	[
@@ -538,25 +538,38 @@
 			"buffers":
 			[
 				{
-					"file": "/home/niraj/.config/nvim/lua/config/keymaps.lua",
+					"contents": "",
 					"settings":
 					{
-						"buffer_size": 4536,
+						"buffer_size": 0,
 						"line_ending": "Unix"
 					},
 					"undo_stack":
 					[
-					]
-				},
-				{
-					"file": "/home/niraj/.config/nvim/lua/config/options.lua",
-					"settings":
-					{
-						"buffer_size": 1558,
-						"line_ending": "Unix"
-					},
-					"undo_stack":
-					[
+						[
+							8,
+							1,
+							"sequence",
+							{
+								"commands":
+								[
+									[
+										"insert",
+										{
+											"characters": "heallo"
+										}
+									],
+									[
+										"delete_word",
+										{
+											"forward": false
+										}
+									]
+								]
+							},
+							"BwAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAQAAAAAAAAACAAAAAAAAAAAAAAACAAAAAAAAAAMAAAAAAAAAAAAAAAMAAAAAAAAABAAAAAAAAAAAAAAABAAAAAAAAAAFAAAAAAAAAAAAAAAFAAAAAAAAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGAAAAaGVhbGxv",
+							"AQAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/"
+						]
 					]
 				}
 			],
@@ -677,13 +690,12 @@
 			},
 			"expanded_folders":
 			[
-				"/home/niraj/.config/nvim",
-				"/home/niraj/.config/nvim/lua",
-				"/home/niraj/.config/nvim/lua/config"
+				"/home/niraj/.config/nvim"
 			],
 			"file_history":
 			[
 				"/home/niraj/.config/nvim/lua/config/keymaps.lua",
+				"/home/niraj/.config/nvim/lua/config/options.lua",
 				"/home/niraj/.config/nvim/lua/config/autocmds.lua",
 				"/home/niraj/.config/nvim/lua/plugins/utils/snacks.lua",
 				"/home/niraj/Desktop/install-yaak.sh",
@@ -809,8 +821,7 @@
 				"/home/niraj/.ssh/id_rsa.pub",
 				"/home/niraj/Dropbox/obsidian-vault/Learn-react/React.md",
 				"/home/niraj/Dropbox/obsidian-vault/.obsidian.vimrc",
-				"/home/niraj/Desktop/projects/js/ts-ecom-api/src/routes/products.ts",
-				"/home/niraj/.bash_history"
+				"/home/niraj/Desktop/projects/js/ts-ecom-api/src/routes/products.ts"
 			],
 			"find":
 			{
@@ -857,63 +868,28 @@
 					[
 						{
 							"buffer": 0,
-							"file": "/home/niraj/.config/nvim/lua/config/keymaps.lua",
-							"semi_transient": false,
-							"settings":
-							{
-								"buffer_size": 4536,
-								"regions":
-								{
-								},
-								"selection":
-								[
-									[
-										27,
-										27
-									]
-								],
-								"settings":
-								{
-									"_nv_visual_sel_mode": "mode_visual_line",
-									"highlight_line": true,
-									"syntax": "Packages/Lua/Lua.sublime-syntax",
-									"tab_size": 2,
-									"translate_tabs_to_spaces": true
-								},
-								"translation.x": 0.0,
-								"translation.y": 0.0,
-								"zoom_level": 1.0
-							},
-							"stack_index": 1,
-							"stack_multiselect": false,
-							"type": "text"
-						},
-						{
-							"buffer": 1,
-							"file": "/home/niraj/.config/nvim/lua/config/options.lua",
 							"selected": true,
 							"semi_transient": false,
 							"settings":
 							{
-								"buffer_size": 1558,
+								"buffer_size": 0,
 								"regions":
 								{
 								},
 								"selection":
 								[
 									[
-										1237,
-										1237
+										0,
+										0
 									]
 								],
 								"settings":
 								{
-									"syntax": "Packages/Lua/Lua.sublime-syntax",
-									"tab_size": 2,
-									"translate_tabs_to_spaces": true
+									"auto_name": "",
+									"syntax": "Packages/Text/Plain text.tmLanguage"
 								},
 								"translation.x": 0.0,
-								"translation.y": 951.0,
+								"translation.y": 0.0,
 								"zoom_level": 1.0
 							},
 							"stack_index": 0,
@@ -973,7 +949,7 @@
 				]
 			},
 			"pinned_build_system": "",
-			"position": "1,0,0,0,0,56,50,1016,1090,1920,1080,0",
+			"position": "0,1,0,0,0,0,0,1648,984,1648,1030,0",
 			"project": "",
 			"replace":
 			{
